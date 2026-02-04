@@ -1,0 +1,12 @@
+build/
+.vscode/
+*.o
+*.obj
+*.exe
+*.out
+*.a
+*.lib
+*.pdb
+*.ilk
+*.dSYM/
+data/iris.csv
